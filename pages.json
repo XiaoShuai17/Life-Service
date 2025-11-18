@@ -1,0 +1,144 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "首页",
+				"navigationStyle":"custom"
+			}
+		},
+		{
+			"path" : "pages/register/register",
+			"style" : 
+			{
+				"navigationBarTitleText" : "注册",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/login/login",
+			"style" : 
+			{
+				"navigationBarTitleText" : "登录",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/wo/wo",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/life/life",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"enablePullDownRefresh" : false,
+				"navigationStyle":"custom"
+			}
+		},
+		{
+			"path" : "pages/service/service",
+			"style" : 
+			{
+				"navigationBarTitleText" : "每日新闻简讯",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/feedback/feedback",
+			"style" : 
+			{
+				"navigationBarTitleText" : "用户反馈",
+				"enablePullDownRefresh" : true,
+				"navigationStyle":"custom",
+				"backgroundColor": "#f8f8f8",
+				"backgroundTextStyle": "dark"
+			}
+		},
+		{
+			"path" : "pages/wo/about",
+			"style" : 
+			{
+				"navigationBarTitleText" : "关于我们",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/service/serviceDetail",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/life/phone",
+			"style" : 
+			{
+				"navigationBarTitleText" : "手机话费",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/life/phoneAdd",
+			"style" : 
+			{
+				"navigationBarTitleText" : "话费充值",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/life/pay",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/life/payDateil",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"enablePullDownRefresh" : false
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+		"color": "#7A7E83",
+		"selectedColor": "#3cc51f",
+		"borderStyle": "black",
+		"backgroundColor": "#ffffff",
+		"list": [{
+			"pagePath": "pages/index/index",
+			"iconPath": "static/tabbaricon/index.png",
+			"selectedIconPath": "static/tabbaricon/index2.png",
+			"text": "首页"
+		}, {
+			"pagePath": "pages/service/service",
+			"iconPath": "static/tabbaricon/life.png",
+			"selectedIconPath": "static/tabbaricon/life2.png",
+			"text": "生活"
+			},{
+				"pagePath": "pages/life/life",
+				"iconPath": "static/tabbaricon/service.png",
+				"selectedIconPath": "static/tabbaricon/service2.png",
+				"text": "服务"
+		},{
+				"pagePath": "pages/wo/wo",
+				"iconPath": "static/tabbaricon/wo.png",
+				"selectedIconPath": "static/tabbaricon/wo2.png",
+				"text": "我的"
+		}]
+	}
+}
